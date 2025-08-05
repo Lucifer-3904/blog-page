@@ -1,0 +1,76 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #121212;
+  color: #fff;
+  cursor: url('https://cur.cursors-4u.net/transport/images10/tra923.gif'), auto;
+}
+
+header {
+  background: #1a1a1a;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 10px #bb00ff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+  color: #e6e6e6;
+  text-shadow: 0 0 10px #bb00ff;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #bb00ff;
+  text-decoration: none;
+}
+
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section {
+  margin-bottom: 40px;
+  background: rgba(30, 30, 30, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #bb00ff;
+}
+
+.car-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+form input, form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+form button {
+  background: #bb00ff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #d633ff;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #1a1a1a;
+  color: #aaa;
+}

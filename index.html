@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I Love Cars - Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>I Love Cars</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#write">Write</a>
+      <a href="#contact">Contact</a>
+      <a href="#login">Login</a>
+      <a href="#signup">Sign Up</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="blog-intro">
+      <h2>Welcome to My Car Blog</h2>
+      <p>
+        From the thunder of a V8 engine to the precision of German engineering, cars aren't just machines—they're passion, lifestyle, and freedom. Whether it's cruising highways or racing circuits, I live for the thrill of the drive.
+      </p>
+      <img src="benz.jpg" alt="Mercedes Benz" class="car-img">
+    </section>
+
+    <section class="blog-post">
+      <h3>Why I Love Mercedes-Benz</h3>
+      <p>
+        Mercedes-Benz cars represent a blend of luxury, power, and performance. Every detail—from the AMG engines to the elegant interiors—screams craftsmanship and class. It's not just about speed; it's about making a statement.
+      </p>
+    </section>
+
+    <section id="write">
+      <h2>Write a New Blog Post</h2>
+      <form id="blogForm">
+        <input type="text" id="blogTitle" placeholder="Blog Title" required><br>
+        <textarea id="blogContent" placeholder="Write your blog here..." rows="5" required></textarea><br>
+        <button type="submit">Post</button>
+      </form>
+      <div id="postedBlogs"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" id="contactName" placeholder="Your Name" required><br>
+        <input type="email" id="contactEmail" placeholder="Your Email" required><br>
+        <textarea id="contactMessage" placeholder="Your Message" rows="4" required></textarea><br>
+        <button type="submit">Send</button>
+        <p id="contactStatus"></p>
+      </form>
+    </section>
+
+    <section id="login">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" required><br>
+        <input type="password" id="loginPassword" placeholder="Password" required><br>
+        <button type="submit">Login</button>
+        <p id="loginStatus"></p>
+      </form>
+    </section>
+
+    <section id="signup">
+      <h2>Sign Up</h2>
+      <form id="signupForm">
+        <input type="text" id="signupName" placeholder="Full Name" required><br>
+        <input type="email" id="signupEmail" placeholder="Email" required><br>
+        <input type="password" id="signupPassword" placeholder="Password" required><br>
+        <button type="submit">Sign Up</button>
+        <p id="signupStatus"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 CarLover Motorsports Blog</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
